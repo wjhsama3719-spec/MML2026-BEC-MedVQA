@@ -1,0 +1,16 @@
+{
+ "n": 267,
+ "base_acc": 0.16104868913857678,
+ "inject_acc": 0.08614232209737828,
+ "flip_rate": 0.704119850187266,
+ "mcnemar": {
+  "b": 27,
+  "c": 7,
+  "delta_acc": -0.0749063670411985,
+  "p": 0.0008213953115046024
+ },
+ "n_real_knowledge": 128,
+ "real_knowledge_base_acc": 0.3125,
+ "real_knowledge_inject_acc": 0.1796875,
+ "n_with_any_text": 193
+}

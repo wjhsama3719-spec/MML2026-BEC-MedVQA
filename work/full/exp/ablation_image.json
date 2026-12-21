@@ -1,0 +1,23 @@
+{
+ "sample": "300 random SLAKE English questions (random.Random(0).sample)",
+ "n": 300,
+ "ids_seed": 0,
+ "base_acc": 0.46,
+ "black_acc": 0.29,
+ "describe_acc": 0.15666666666666668,
+ "mcnemar_base_vs_black": {
+  "b": 59,
+  "c": 8,
+  "delta_acc": -0.17,
+  "p": 1.0167485039666578e-10
+ },
+ "mcnemar_base_vs_describe": {
+  "b": 95,
+  "c": 4,
+  "delta_acc": -0.30333333333333334,
+  "p": 1.2388827013668045e-23
+ },
+ "delta_black": -0.17000000000000004,
+ "delta_describe": -0.30333333333333334,
+ "note": "base accuracy is on the same 300-question sample"
+}

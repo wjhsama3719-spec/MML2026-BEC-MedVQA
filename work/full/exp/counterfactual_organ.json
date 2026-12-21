@@ -1,0 +1,15 @@
+{
+ "sample": "300 random SLAKE English questions (seed 0)",
+ "n": 300,
+ "base_acc": 0.46,
+ "swapped_acc": 0.21,
+ "flip_rate_exact_norm": 0.67,
+ "flip_rate_polarity": 0.1,
+ "mcnemar": {
+  "b": 82,
+  "c": 7,
+  "delta_acc": -0.25,
+  "p": 2.428370408743998e-17
+ },
+ "note": "each question is paired with a random image from a different organ/location"
+}
