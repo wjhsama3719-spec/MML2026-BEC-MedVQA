@@ -1,0 +1,100 @@
+{
+ "n_test": 2094,
+ "n_images": 180,
+ "content_type": {
+  "Organ": 507,
+  "Position": 375,
+  "Abnormality": 311,
+  "KG": 267,
+  "Modality": 228,
+  "Size": 124,
+  "Plane": 116,
+  "Quantity": 89,
+  "Color": 65,
+  "Shape": 12
+ },
+ "q_lang": {
+  "en": 1061,
+  "zh": 1033
+ },
+ "languages": {
+  "en": 1061,
+  "zh": 1033
+ },
+ "hit_overall": {
+  "hit": 1229,
+  "n": 2094,
+  "rate": 0.5869149952244508
+ },
+ "hit_by_lang": {
+  "en": {
+   "hit": 729,
+   "n": 1061,
+   "rate": 0.6870876531573987
+  },
+  "zh": {
+   "hit": 500,
+   "n": 1033,
+   "rate": 0.484027105517909
+  }
+ },
+ "hit_by_lang_type": {
+  "en|OPEN": {
+   "hit": 456,
+   "n": 645,
+   "rate": 0.7069767441860465
+  },
+  "en|CLOSED": {
+   "hit": 273,
+   "n": 416,
+   "rate": 0.65625
+  },
+  "zh|OPEN": {
+   "hit": 293,
+   "n": 613,
+   "rate": 0.47797716150081565
+  },
+  "zh|CLOSED": {
+   "hit": 207,
+   "n": 420,
+   "rate": 0.4928571428571429
+  }
+ },
+ "kvqa": {
+  "n": 267,
+  "relations": {
+   "effect": 26,
+   "symptom": 9,
+   "belong to": 29,
+   "function": 15,
+   "cause": 6,
+   "damage": 12,
+   "prevent": 8,
+   "treat": 7,
+   "be used for": 7,
+   "part of": 16,
+   "can": 8,
+   "role": 2,
+   "could": 3,
+   "伤害": 9,
+   "治疗": 11,
+   "属于": 42,
+   "症状": 9,
+   "功能": 11,
+   "被用于": 13,
+   "病因": 7,
+   "预防": 8,
+   "可以": 6,
+   "作用": 3
+  },
+  "groups": {
+   "function": 94,
+   "symptom": 18,
+   "anatomy": 87,
+   "cause": 13,
+   "harm": 21,
+   "treatment": 34
+  }
+ },
+ "answer_type_raw_trailing_space": 0
+}

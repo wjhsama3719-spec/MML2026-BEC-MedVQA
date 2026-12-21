@@ -1,0 +1,29 @@
+{
+ "comparison": "BEC+ RF (40d) vs question-only RF + q_nwords",
+ "n": 2122,
+ "becplus_auc": 0.8497962705953525,
+ "qonly_auc": 0.8139505711540513,
+ "becplus_aurc": 0.26132954385268553,
+ "qonly_aurc": 0.2825350106092165,
+ "becplus_err10": 0.06132075471698113,
+ "qonly_err10": 0.04716981132075472,
+ "delong": {
+  "auc1": 0.8497962705953523,
+  "auc2": 0.8139505711540513,
+  "delta": 0.035845699441301004,
+  "z": 5.252916629750798,
+  "p": 1.497093135800913e-07,
+  "se": 0.006823961232942992
+ },
+ "paired_bootstrap_delta_auc": {
+  "n_boot": 5000,
+  "seed": 20261221,
+  "unit": "question id (both arms of a question resampled together)",
+  "mean": 0.03588839824816955,
+  "ci_lo": 0.020905871669645314,
+  "ci_hi": 0.05095735228711891,
+  "p_one_sided_delta_le_0": 0.0,
+  "becplus_boot_mean": 0.8498409489790291,
+  "qonly_boot_mean": 0.8139525507308596
+ }
+}

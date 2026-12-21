@@ -1,0 +1,272 @@
+{
+ "type_prior_variants": {
+  "answer_type_only": {
+   "n_features": 2,
+   "auc": 0.583316430020284,
+   "aurc": 0.4708715604501519,
+   "err_at_10": 0.46226415094339623
+  },
+  "content_type_only": {
+   "n_features": 10,
+   "auc": 0.6902258816412227,
+   "aurc": 0.37413738184545536,
+   "err_at_10": 0.1509433962264151
+  },
+  "additive_answer_plus_content": {
+   "n_features": 12,
+   "auc": 0.7146098003629764,
+   "aurc": 0.36152176634341526,
+   "err_at_10": 0.1509433962264151
+  },
+  "interaction_qtype_x_content (current)": {
+   "n_features": 18,
+   "auc": 0.7489938080495355,
+   "aurc": 0.32843490243791834,
+   "err_at_10": 0.15566037735849056
+  },
+  "answer_type_freq_prior": {
+   "auc": 0.583316430020284,
+   "aurc": 0.4708715604501519,
+   "err_at_10": 0.46226415094339623
+  },
+  "content_type_freq_prior": {
+   "auc": 0.6902387815380235,
+   "aurc": 0.3741665591875894,
+   "err_at_10": 0.1509433962264151
+  },
+  "content_type_accuracy_table": {
+   "Quantity": {
+    "n": 104,
+    "acc": 0.0
+   },
+   "Shape": {
+    "n": 14,
+    "acc": 0.14285714285714285
+   },
+   "KG": {
+    "n": 296,
+    "acc": 0.30067567567567566
+   },
+   "Color": {
+    "n": 68,
+    "acc": 0.35294117647058826
+   },
+   "Abnormality": {
+    "n": 300,
+    "acc": 0.36333333333333334
+   },
+   "Position": {
+    "n": 372,
+    "acc": 0.4731182795698925
+   },
+   "Plane": {
+    "n": 116,
+    "acc": 0.5431034482758621
+   },
+   "Size": {
+    "n": 130,
+    "acc": 0.5461538461538461
+   },
+   "Organ": {
+    "n": 506,
+    "acc": 0.5968379446640316
+   },
+   "Modality": {
+    "n": 216,
+    "acc": 0.8518518518518519
+   }
+  },
+  "answer_type_accuracy_table": {
+   "CLOSED": {
+    "n": 832,
+    "acc": 0.6129807692307693
+   },
+   "OPEN": {
+    "n": 1290,
+    "acc": 0.3953488372093023
+   }
+  }
+ },
+ "blind_spot_variants": {
+  "per_type": {
+   "Abnormality": {
+    "n_records": 300,
+    "q_no_entity_records": 124,
+    "qno_and_apred_no": 36,
+    "qno_and_agold_no": 74,
+    "qno_and_apred_yes": 88,
+    "qno_and_agold_yes": 50
+   },
+   "Color": {
+    "n_records": 68,
+    "q_no_entity_records": 10,
+    "qno_and_apred_no": 9,
+    "qno_and_agold_no": 10,
+    "qno_and_apred_yes": 1,
+    "qno_and_agold_yes": 0
+   },
+   "KG": {
+    "n_records": 296,
+    "q_no_entity_records": 84,
+    "qno_and_apred_no": 38,
+    "qno_and_agold_no": 32,
+    "qno_and_apred_yes": 46,
+    "qno_and_agold_yes": 52
+   },
+   "Modality": {
+    "n_records": 216,
+    "q_no_entity_records": 216,
+    "qno_and_apred_no": 147,
+    "qno_and_agold_no": 216,
+    "qno_and_apred_yes": 69,
+    "qno_and_agold_yes": 0
+   },
+   "Organ": {
+    "n_records": 506,
+    "q_no_entity_records": 214,
+    "qno_and_apred_no": 56,
+    "qno_and_agold_no": 78,
+    "qno_and_apred_yes": 158,
+    "qno_and_agold_yes": 136
+   },
+   "Plane": {
+    "n_records": 116,
+    "q_no_entity_records": 116,
+    "qno_and_apred_no": 116,
+    "qno_and_agold_no": 116,
+    "qno_and_apred_yes": 0,
+    "qno_and_agold_yes": 0
+   },
+   "Position": {
+    "n_records": 372,
+    "q_no_entity_records": 110,
+    "qno_and_apred_no": 28,
+    "qno_and_agold_no": 46,
+    "qno_and_apred_yes": 82,
+    "qno_and_agold_yes": 64
+   },
+   "Quantity": {
+    "n_records": 104,
+    "q_no_entity_records": 92,
+    "qno_and_apred_no": 91,
+    "qno_and_agold_no": 92,
+    "qno_and_apred_yes": 1,
+    "qno_and_agold_yes": 0
+   },
+   "Shape": {
+    "n_records": 14,
+    "q_no_entity_records": 0,
+    "qno_and_apred_no": 0,
+    "qno_and_agold_no": 0,
+    "qno_and_apred_yes": 0,
+    "qno_and_agold_yes": 0
+   },
+   "Size": {
+    "n_records": 130,
+    "q_no_entity_records": 78,
+    "qno_and_apred_no": 1,
+    "qno_and_agold_no": 0,
+    "qno_and_apred_yes": 77,
+    "qno_and_agold_yes": 78
+   }
+  },
+  "candidates": {
+   "KG_only (current)": {
+    "blind_pred_anyans": 84,
+    "blind_pred_qno_ansno": 38,
+    "blind_gold_anyans": 84,
+    "blind_gold_qno_ansno": 32,
+    "target_pred": 324,
+    "target_gold": 224
+   },
+   "KG+Organ": {
+    "blind_pred_anyans": 298,
+    "blind_pred_qno_ansno": 94,
+    "blind_gold_anyans": 298,
+    "blind_gold_qno_ansno": 110,
+    "target_pred": 324,
+    "target_gold": 224
+   },
+   "KG+Abnormality": {
+    "blind_pred_anyans": 208,
+    "blind_pred_qno_ansno": 74,
+    "blind_gold_anyans": 208,
+    "blind_gold_qno_ansno": 106,
+    "target_pred": 324,
+    "target_gold": 224
+   },
+   "KG+Organ+Abnormality": {
+    "blind_pred_anyans": 422,
+    "blind_pred_qno_ansno": 130,
+    "blind_gold_anyans": 422,
+    "blind_gold_qno_ansno": 184,
+    "target_pred": 324,
+    "target_gold": 224
+   },
+   "KG+Organ+Abnormality+Position": {
+    "blind_pred_anyans": 532,
+    "blind_pred_qno_ansno": 158,
+    "blind_gold_anyans": 532,
+    "blind_gold_qno_ansno": 230,
+    "target_pred": 324,
+    "target_gold": 224
+   },
+   "all_except_Modality": {
+    "blind_pred_anyans": 828,
+    "blind_pred_qno_ansno": 375,
+    "blind_gold_anyans": 828,
+    "blind_gold_qno_ansno": 448,
+    "target_pred": 324,
+    "target_gold": 224
+   },
+   "all_except_Modality_Plane": {
+    "blind_pred_anyans": 712,
+    "blind_pred_qno_ansno": 259,
+    "blind_gold_anyans": 712,
+    "blind_gold_qno_ansno": 332,
+    "target_pred": 324,
+    "target_gold": 224
+   },
+   "KG+Organ+Abnormality+Position+Size+Quantity": {
+    "blind_pred_anyans": 702,
+    "blind_pred_qno_ansno": 250,
+    "blind_gold_anyans": 702,
+    "blind_gold_qno_ansno": 322,
+    "target_pred": 324,
+    "target_gold": 224
+   },
+   "all": {
+    "blind_pred_anyans": 1044,
+    "blind_pred_qno_ansno": 522,
+    "blind_gold_anyans": 1044,
+    "blind_gold_qno_ansno": 664,
+    "target_pred": 324,
+    "target_gold": 224
+   },
+   "Organ_only": {
+    "blind_pred_anyans": 214,
+    "blind_pred_qno_ansno": 56,
+    "blind_gold_anyans": 214,
+    "blind_gold_qno_ansno": 78,
+    "target_pred": 324,
+    "target_gold": 224
+   },
+   "Abnormality_only": {
+    "blind_pred_anyans": 124,
+    "blind_pred_qno_ansno": 36,
+    "blind_gold_anyans": 124,
+    "blind_gold_qno_ansno": 74,
+    "target_pred": 324,
+    "target_gold": 224
+   },
+   "Modality_only": {
+    "blind_pred_anyans": 216,
+    "blind_pred_qno_ansno": 147,
+    "blind_gold_anyans": 216,
+    "blind_gold_qno_ansno": 216,
+    "target_pred": 324,
+    "target_gold": 224
+   }
+  }
+ }
+}

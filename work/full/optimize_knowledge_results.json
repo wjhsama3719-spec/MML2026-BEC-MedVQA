@@ -1,0 +1,86 @@
+{
+ "0_base_no_knowledge": {
+  "n_features": 6,
+  "auc": 0.7014407850254438,
+  "aurc": 0.37230975200654803,
+  "err_at_10": 0.2830188679245283
+ },
+ "1_joint_scalar_current_map": {
+  "n_features": 7,
+  "auc": 0.6991067933525498,
+  "aurc": 0.3724246115054085,
+  "err_at_10": 0.27358490566037735
+ },
+ "1_joint_scalar_orig_map_only_consistent_conflict": {
+  "n_features": 7,
+  "auc": 0.7009950713497741,
+  "aurc": 0.3732970291182656,
+  "err_at_10": 0.28773584905660377
+ },
+ "1_joint_scalar_binary_consistent_vs_bad": {
+  "n_features": 7,
+  "auc": 0.6991067933525498,
+  "aurc": 0.3724246115054085,
+  "err_at_10": 0.27358490566037735
+ },
+ "2_stratified_onehot": {
+  "n_features": 12,
+  "auc": 0.7043913028006121,
+  "aurc": 0.3736861880267392,
+  "err_at_10": 0.2830188679245283
+ },
+ "3_stratified_plus_group_x_sc": {
+  "n_features": 18,
+  "auc": 0.7101597807907192,
+  "aurc": 0.36314353221953816,
+  "err_at_10": 0.19339622641509435
+ },
+ "4_stratified_plus_group_x_allbehav": {
+  "n_features": 42,
+  "auc": 0.7291083947190491,
+  "aurc": 0.3559726224725269,
+  "err_at_10": 0.25471698113207547
+ },
+ "5_richKG_numeric_continuous": {
+  "n_features": 12,
+  "auc": 0.6979631507775524,
+  "aurc": 0.37529950982493315,
+  "err_at_10": 0.2688679245283019
+ },
+ "6_richKG_plus_strata": {
+  "n_features": 18,
+  "auc": 0.7017468239564428,
+  "aurc": 0.37889069970124284,
+  "err_at_10": 0.2971698113207547
+ },
+ "7_qa4+hop_features": {
+  "n_features": 15,
+  "auc": 0.7068689726344258,
+  "aurc": 0.37393631637124575,
+  "err_at_10": 0.2783018867924528
+ },
+ "8_base+content_type (no knowledge)": {
+  "n_features": 16,
+  "auc": 0.7845165652467883,
+  "aurc": 0.3182748854189632,
+  "err_at_10": 0.18867924528301888
+ },
+ "9_base+ct+kg_onehot": {
+  "n_features": 22,
+  "auc": 0.7841197822141561,
+  "aurc": 0.31881203265243513,
+  "err_at_10": 0.19339622641509435
+ },
+ "10_base+ct+kg_onehot+inter": {
+  "n_features": 28,
+  "auc": 0.7839854453578166,
+  "aurc": 0.31620887852548024,
+  "err_at_10": 0.18867924528301888
+ },
+ "11_base+ct+richKG": {
+  "n_features": 22,
+  "auc": 0.7770243941496744,
+  "aurc": 0.3254731066358867,
+  "err_at_10": 0.20754716981132076
+ }
+}

@@ -1,0 +1,686 @@
+{
+ "score_likelihood": {
+  "base": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   }
+  },
+  "mmedpo": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   }
+  }
+ },
+ "score_type_prior": {
+  "base": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   }
+  },
+  "mmedpo": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   }
+  }
+ },
+ "score_format": {
+  "base": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   }
+  },
+  "mmedpo": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.17984934086629,
+    "sd_test_coverage": 0.14690412336324687,
+    "mean_test_risk_when_any": 0.25580199415836685,
+    "sd_test_risk": 0.008644192616386269,
+    "fraction_test_risk_le_alpha": 1.0,
+    "mean_coverage_when_risk_le_alpha": 0.17984934086629
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   }
+  }
+ },
+ "score_BEC_original": {
+  "base": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.002165725047080979,
+    "sd_test_coverage": 0.009440176619720856,
+    "mean_test_risk_when_any": 0.2608695652173913,
+    "sd_test_risk": 0.0,
+    "fraction_test_risk_le_alpha": 0.0,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.07947269303201507,
+    "sd_test_coverage": 0.063743125460397,
+    "mean_test_risk_when_any": 0.23805606511378424,
+    "sd_test_risk": 0.040155213848254025,
+    "fraction_test_risk_le_alpha": 1.0,
+    "mean_coverage_when_risk_le_alpha": 0.07947269303201507
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   }
+  },
+  "mmedpo": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.002165725047080979,
+    "sd_test_coverage": 0.009440176619720856,
+    "mean_test_risk_when_any": 0.2608695652173913,
+    "sd_test_risk": 0.0,
+    "fraction_test_risk_le_alpha": 0.0,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.08587570621468926,
+    "sd_test_coverage": 0.07305511727058694,
+    "mean_test_risk_when_any": 0.2381115073698275,
+    "sd_test_risk": 0.040803791325323094,
+    "fraction_test_risk_le_alpha": 0.9230769230769231,
+    "mean_coverage_when_risk_le_alpha": 0.07325800376647834
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   }
+  }
+ },
+ "score_BEC_modified": {
+  "base": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.001977401129943503,
+    "sd_test_coverage": 0.008619291696266868,
+    "mean_test_risk_when_any": 0.3333333333333333,
+    "sd_test_risk": 0.0,
+    "fraction_test_risk_le_alpha": 0.0,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0807909604519774,
+    "sd_test_coverage": 0.10738410745422472,
+    "mean_test_risk_when_any": 0.27445497488807663,
+    "sd_test_risk": 0.02253128356879357,
+    "fraction_test_risk_le_alpha": 0.875,
+    "mean_coverage_when_risk_le_alpha": 0.07928436911487759
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   }
+  },
+  "mmedpo": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.001977401129943503,
+    "sd_test_coverage": 0.008619291696266868,
+    "mean_test_risk_when_any": 0.3333333333333333,
+    "sd_test_risk": 0.0,
+    "fraction_test_risk_le_alpha": 0.0,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.2599811676082862,
+    "sd_test_coverage": 0.14213712557400474,
+    "mean_test_risk_when_any": 0.25416892337569674,
+    "sd_test_risk": 0.025367283329463187,
+    "fraction_test_risk_le_alpha": 1.0,
+    "mean_coverage_when_risk_le_alpha": 0.2599811676082862
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   }
+  }
+ },
+ "score_BECplus_RF": {
+  "base": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0032015065913370997,
+    "sd_test_coverage": 0.013955043698717789,
+    "mean_test_risk_when_any": 0.11764705882352941,
+    "sd_test_risk": 0.0,
+    "fraction_test_risk_le_alpha": 0.0,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.07071563088512242,
+    "sd_test_coverage": 0.053294254438127915,
+    "mean_test_risk_when_any": 0.11826654236182836,
+    "sd_test_risk": 0.04101834286559988,
+    "fraction_test_risk_le_alpha": 1.0,
+    "mean_coverage_when_risk_le_alpha": 0.07071563088512242
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.2794726930320151,
+    "sd_test_coverage": 0.0826297878644519,
+    "mean_test_risk_when_any": 0.23870063618625878,
+    "sd_test_risk": 0.041869157407132006,
+    "fraction_test_risk_le_alpha": 0.9473684210526315,
+    "mean_coverage_when_risk_le_alpha": 0.2612994350282486
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.027306967984934087,
+    "sd_test_coverage": 0.04800043800183902,
+    "mean_test_risk_when_any": 0.1506811667314908,
+    "sd_test_risk": 0.008907842577752168,
+    "fraction_test_risk_le_alpha": 1.0,
+    "mean_coverage_when_risk_le_alpha": 0.027306967984934087
+   }
+  },
+  "mmedpo": {
+   "a0.1_nominal": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.04331450094161959,
+    "sd_test_coverage": 0.06668368812461911,
+    "mean_test_risk_when_any": 0.08284467340815997,
+    "sd_test_risk": 0.020448974155524706,
+    "fraction_test_risk_le_alpha": 0.8333333333333334,
+    "mean_coverage_when_risk_le_alpha": 0.03493408662900189
+   },
+   "a0.1_bonf": {
+    "alpha": 0.1,
+    "mean_test_coverage": 0.0,
+    "sd_test_coverage": 0.0,
+    "mean_test_risk_when_any": NaN,
+    "sd_test_risk": NaN,
+    "fraction_test_risk_le_alpha": NaN,
+    "mean_coverage_when_risk_le_alpha": 0.0
+   },
+   "a0.2_nominal": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.33822975517890763,
+    "sd_test_coverage": 0.044375764867318694,
+    "mean_test_risk_when_any": 0.1364671570378585,
+    "sd_test_risk": 0.030861240814303328,
+    "fraction_test_risk_le_alpha": 1.0,
+    "mean_coverage_when_risk_le_alpha": 0.33822975517890763
+   },
+   "a0.2_bonf": {
+    "alpha": 0.2,
+    "mean_test_coverage": 0.04001883239171375,
+    "sd_test_coverage": 0.07049423566930949,
+    "mean_test_risk_when_any": 0.10084788339706649,
+    "sd_test_risk": 0.03336203223779489,
+    "fraction_test_risk_le_alpha": 1.0,
+    "mean_coverage_when_risk_le_alpha": 0.04001883239171375
+   },
+   "a0.3_nominal": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.5782485875706215,
+    "sd_test_coverage": 0.02579058056979226,
+    "mean_test_risk_when_any": 0.23916802401554982,
+    "sd_test_risk": 0.024027712592196746,
+    "fraction_test_risk_le_alpha": 1.0,
+    "mean_coverage_when_risk_le_alpha": 0.5782485875706215
+   },
+   "a0.3_bonf": {
+    "alpha": 0.3,
+    "mean_test_coverage": 0.45273069679849354,
+    "sd_test_coverage": 0.044821092278719395,
+    "mean_test_risk_when_any": 0.18357194282302866,
+    "sd_test_risk": 0.024118934901651505,
+    "fraction_test_risk_le_alpha": 1.0,
+    "mean_coverage_when_risk_le_alpha": 0.45273069679849354
+   }
+  }
+ }
+}

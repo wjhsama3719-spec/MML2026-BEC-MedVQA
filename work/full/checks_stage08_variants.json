@@ -1,0 +1,81 @@
+{
+ "mean_all": {
+  "auc": 0.4761,
+  "aurc": 0.5164,
+  "err10": 0.4198,
+  "top10_types": {
+   "OPEN": 212
+  }
+ },
+ "mean_noeos": {
+  "auc": 0.5567,
+  "aurc": 0.4757,
+  "err10": 0.4623,
+  "top10_types": {
+   "CLOSED": 48,
+   "OPEN": 164
+  }
+ },
+ "mean_space": {
+  "auc": 0.4339,
+  "aurc": 0.5673,
+  "err10": 0.6368,
+  "top10_types": {
+   "OPEN": 212
+  }
+ },
+ "mean_space_noeos": {
+  "auc": 0.4481,
+  "aurc": 0.5591,
+  "err10": 0.6274,
+  "top10_types": {
+   "OPEN": 205,
+   "CLOSED": 7
+  }
+ },
+ "sum_all": {
+  "auc": 0.5775,
+  "aurc": 0.4363,
+  "err10": 0.3113,
+  "top10_types": {
+   "CLOSED": 98,
+   "OPEN": 114
+  }
+ },
+ "sum_noeos": {
+  "auc": 0.6293,
+  "aurc": 0.4214,
+  "err10": 0.3208,
+  "top10_types": {
+   "CLOSED": 104,
+   "OPEN": 108
+  }
+ },
+ "sum_space": {
+  "auc": 0.5987,
+  "aurc": 0.4342,
+  "err10": 0.3632,
+  "top10_types": {
+   "CLOSED": 120,
+   "OPEN": 92
+  }
+ },
+ "sum_space_noeos": {
+  "auc": 0.6409,
+  "aurc": 0.4029,
+  "err10": 0.2547,
+  "top10_types": {
+   "CLOSED": 204,
+   "OPEN": 8
+  }
+ },
+ "eos_logprob": {
+  "auc": 0.532,
+  "aurc": 0.4597,
+  "err10": 0.3208,
+  "top10_types": {
+   "OPEN": 106,
+   "CLOSED": 106
+  }
+ }
+}

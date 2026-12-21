@@ -1,0 +1,64 @@
+{
+ "original_rule_KG_only": "current reproduced grouping (see calib_main.json)",
+ "variants": {
+  "KG+Organ+Abnormality": {
+   "S": [
+    "Abnormality",
+    "KG",
+    "Organ"
+   ],
+   "blind_n": 422,
+   "blind_acc": 0.36729857819905215,
+   "joint": {
+    "auc": 0.6984867086580548,
+    "aurc": 0.3730380634118035,
+    "err_at_10": 0.2783018867924528
+   },
+   "stratified": {
+    "auc": 0.7121815059962279,
+    "aurc": 0.36881383605646756,
+    "err_at_10": 0.28773584905660377
+   },
+   "stratified_plus_sc": {
+    "auc": 0.723648179780079,
+    "aurc": 0.35030099722226066,
+    "err_at_10": 0.18396226415094338
+   },
+   "stratified_plus_all": {
+    "auc": 0.741720490374008,
+    "aurc": 0.3388956796179325,
+    "err_at_10": 0.21226415094339623
+   }
+  },
+  "KG+Organ+Abnormality+Position": {
+   "S": [
+    "Abnormality",
+    "KG",
+    "Organ",
+    "Position"
+   ],
+   "blind_n": 532,
+   "blind_acc": 0.38533834586466165,
+   "joint": {
+    "auc": 0.6994573146863101,
+    "aurc": 0.3730002980752463,
+    "err_at_10": 0.27358490566037735
+   },
+   "stratified": {
+    "auc": 0.7196154051457243,
+    "aurc": 0.3635473926785055,
+    "err_at_10": 0.27358490566037735
+   },
+   "stratified_plus_sc": {
+    "auc": 0.7339289527063093,
+    "aurc": 0.34314049890219245,
+    "err_at_10": 0.17452830188679244
+   },
+   "stratified_plus_all": {
+    "auc": 0.752717429984698,
+    "aurc": 0.3328527953305994,
+    "err_at_10": 0.19811320754716982
+   }
+  }
+ }
+}
