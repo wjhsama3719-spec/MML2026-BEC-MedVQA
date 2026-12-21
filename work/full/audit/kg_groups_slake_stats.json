@@ -1,0 +1,19 @@
+{
+ "pred_counts": {
+  "knowledge_free": 484,
+  "consistent": 631,
+  "missing": 476,
+  "conflict": 159,
+  "no_answer_entity": 288,
+  "blind_spot": 84
+ },
+ "gold_counts": {
+  "knowledge_free": 632,
+  "conflict": 198,
+  "missing": 328,
+  "no_answer_entity": 640,
+  "consistent": 240,
+  "blind_spot": 84
+ },
+ "n": 2122
+}
