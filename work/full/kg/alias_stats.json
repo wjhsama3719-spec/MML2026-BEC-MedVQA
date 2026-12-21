@@ -1,0 +1,18 @@
+{
+ "n_triples": 5226,
+ "n_entities": 3844,
+ "n_aliases": 4619,
+ "max_alias_len": 64,
+ "tables": {
+  "en_organ_rel.csv": 103,
+  "en_organ.csv": 281,
+  "en_disease.csv": 2216,
+  "organ_rel.csv": 103,
+  "organ.csv": 307,
+  "disease.csv": 2216
+ },
+ "languages": {
+  "en": 2600,
+  "zh": 2626
+ }
+}
