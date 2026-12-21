@@ -4,7 +4,11 @@
 
 **Jiahang Wang** (`2024337621259`), December 2026.
 
+## Framework
 
+![BEC framework](figures/fig92_scheme_main.png)
+
+*Editable SVG: [fig92_scheme_main.svg](figures/fig92_scheme_main.svg)*
 
 ---
 
