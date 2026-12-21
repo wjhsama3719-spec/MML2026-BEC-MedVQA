@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="874.4pt" height="334.4pt" viewBox="0 0 874.4 334.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-21T15:43:25.855076</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 334.4 
+L 874.4 334.4 
+L 874.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 25.26 123.68 
+L 212.74 123.68 
+Q 225.64 123.68 225.64 118.88 
+L 225.64 17.12 
+Q 225.64 12.32 212.74 12.32 
+L 25.26 12.32 
+Q 12.36 12.32 12.36 17.12 
+L 12.36 118.88 
+Q 12.36 123.68 25.26 123.68 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #f2f7ff; stroke: #3f6e9e; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 248.86 123.68 
+L 419.14 123.68 
+Q 432.04 123.68 432.04 118.88 
+L 432.04 17.12 
+Q 432.04 12.32 419.14 12.32 
+L 248.86 12.32 
+Q 235.96 12.32 235.96 17.12 
+L 235.96 118.88 
+Q 235.96 123.68 248.86 123.68 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #f2f7ff; stroke: #3f6e9e; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 455.26 123.68 
+L 642.74 123.68 
+Q 655.64 123.68 655.64 118.88 
+L 655.64 17.12 
+Q 655.64 12.32 642.74 12.32 
+L 455.26 12.32 
+Q 442.36 12.32 442.36 17.12 
+L 442.36 118.88 
+Q 442.36 123.68 455.26 123.68 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #f2f7ff; stroke: #3f6e9e; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 678.86 123.68 
+L 849.14 123.68 
+Q 862.04 123.68 862.04 118.88 
+L 862.04 17.12 
+Q 862.04 12.32 849.14 12.32 
+L 678.86 12.32 
+Q 665.96 12.32 665.96 17.12 
+L 665.96 118.88 
+Q 665.96 123.68 678.86 123.68 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #f2f7ff; stroke: #3f6e9e; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 25.26 299.68 
+L 152.54 299.68 
+Q 165.44 299.68 165.44 294.88 
+L 165.44 164.32 
+Q 165.44 159.52 152.54 159.52 
+L 25.26 159.52 
+Q 12.36 159.52 12.36 164.32 
+L 12.36 294.88 
+Q 12.36 299.68 25.26 299.68 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #eeeeee; stroke: #777777; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 197.26 299.68 
+L 324.54 299.68 
+Q 337.44 299.68 337.44 294.88 
+L 337.44 164.32 
+Q 337.44 159.52 324.54 159.52 
+L 197.26 159.52 
+Q 184.36 159.52 184.36 164.32 
+L 184.36 294.88 
+Q 184.36 299.68 197.26 299.68 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #e6e0f3; stroke: #6a4c93; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 369.26 299.68 
+L 496.54 299.68 
+Q 509.44 299.68 509.44 294.88 
+L 509.44 164.32 
+Q 509.44 159.52 496.54 159.52 
+L 369.26 159.52 
+Q 356.36 159.52 356.36 164.32 
+L 356.36 294.88 
+Q 356.36 299.68 369.26 299.68 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #e4f3e6; stroke: #2d7a3e; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 541.26 299.68 
+L 668.54 299.68 
+Q 681.44 299.68 681.44 294.88 
+L 681.44 164.32 
+Q 681.44 159.52 668.54 159.52 
+L 541.26 159.52 
+Q 528.36 159.52 528.36 164.32 
+L 528.36 294.88 
+Q 528.36 299.68 541.26 299.68 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #fff1d9; stroke: #9a6500; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 713.26 299.68 
+L 840.54 299.68 
+Q 853.44 299.68 853.44 294.88 
+L 853.44 164.32 
+Q 853.44 159.52 840.54 159.52 
+L 713.26 159.52 
+Q 700.36 159.52 700.36 164.32 
+L 700.36 294.88 
+Q 700.36 299.68 713.26 299.68 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #f8dede; stroke: #9b2d2d; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 162 231.2 
+Q 174.04 231.2 184.291146 231.2 
+" clip-path="url(#p169b7a44a9)" style="fill: none; stroke: #456b8a; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 178.691146 228.4 
+L 184.291146 231.2 
+L 178.691146 234 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #456b8a; stroke: #456b8a; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 334 231.2 
+Q 346.04 231.2 356.291146 231.2 
+" clip-path="url(#p169b7a44a9)" style="fill: none; stroke: #456b8a; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 350.691146 228.4 
+L 356.291146 231.2 
+L 350.691146 234 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #456b8a; stroke: #456b8a; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 506 231.2 
+Q 518.04 231.2 528.291146 231.2 
+" clip-path="url(#p169b7a44a9)" style="fill: none; stroke: #456b8a; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 522.691146 228.4 
+L 528.291146 231.2 
+L 522.691146 234 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #456b8a; stroke: #456b8a; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 678 231.2 
+Q 690.04 231.2 700.291146 231.2 
+" clip-path="url(#p169b7a44a9)" style="fill: none; stroke: #456b8a; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 694.691146 228.4 
+L 700.291146 231.2 
+L 694.691146 234 
+z
+" clip-path="url(#p169b7a44a9)" style="fill: #456b8a; stroke: #456b8a; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #183b63" x="119" y="33.154688" transform="rotate(-0 119 33.154688)">数据与判对</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="119" y="48.977594" transform="rotate(-0 119 48.977594)">SLAKE 英文 1,061 题 × 2 臂 = 2,122</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="119" y="68.139812" transform="rotate(-0 119 68.139812)">VQA-RAD 官方 451；PathVQA 300</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="119" y="87.331281" transform="rotate(-0 119 87.331281)">CLOSED 极性 / OPEN 金标词覆盖</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #183b63" x="334" y="33.134375" transform="rotate(-0 334 33.134375)">模型与证据</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="334" y="48.733691" transform="rotate(-0 334 48.733691)">LLaVA-Med v1.5 4-bit</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="334" y="67.933691" transform="rotate(-0 334 67.933691)">base / MMedPO LoRA</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="334" y="87.377594" transform="rotate(-0 334 87.377594)">格式·SC·六类·跨臂·质量</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #183b63" x="549" y="33.164062" transform="rotate(-0 549 33.164062)">评估协议</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="549" y="48.733691" transform="rotate(-0 549 48.733691)">GroupKFold(5) by question id</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="549" y="67.933691" transform="rotate(-0 549 67.933691)">AUC / AURC / err@10 / ECE</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="549" y="87.133691" transform="rotate(-0 549 87.133691)">bootstrap · DeLong · McNemar</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #183b63" x="764" y="33.173438" transform="rotate(-0 764 33.173438)">问题设定</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="764" y="48.977594" transform="rotate(-0 764 48.977594)">对比公平性：两臂同题</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="764" y="68.078875" transform="rotate(-0 764 68.078875)">选择性预测</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="764" y="87.316656" transform="rotate(-0 764 87.316656)">题目先验 vs 行为证据</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #183b63" x="88.9" y="179.991875" transform="rotate(-0 88.9 179.991875)">0 基准结果</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="88.9" y="195.622125" transform="rotate(-0 88.9 195.622125)">KG-only 分层</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="88.9" y="214.646484" transform="rotate(-0 88.9 214.646484)">BEC .7102</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="88.9" y="234.0435" transform="rotate(-0 88.9 234.0435)">分层增益 +.011</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #183b63" x="260.9" y="179.90875" transform="rotate(-0 260.9 179.90875)">1 题型先验</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="260.9" y="195.446484" transform="rotate(-0 260.9 195.446484)">answer_type-only</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="260.9" y="214.646484" transform="rotate(-0 260.9 214.646484)">.5833</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="260.9" y="234.022125" transform="rotate(-0 260.9 234.022125)">作为对照基线</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #183b63" x="432.9" y="179.965156" transform="rotate(-0 432.9 179.965156)">2 BEC（扩展定义）</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="432.9" y="195.6435" transform="rotate(-0 432.9 195.6435)">4 类知识依赖题型</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="432.9" y="214.828875" transform="rotate(-0 432.9 214.828875)">组 × 全部行为 (42维)</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="432.9" y="233.846484" transform="rotate(-0 432.9 233.846484)">AUC .7527 (+.053)</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #183b63" x="604.9" y="179.936953" transform="rotate(-0 604.9 179.936953)">3 增强与 BEC+</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="604.9" y="195.671625" transform="rotate(-0 604.9 195.671625)">臂×行为 + logprob -&gt; .7737</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="604.9" y="214.646484" transform="rotate(-0 604.9 214.646484)">content_type/loc/mod RF</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="604.9" y="233.860125" transform="rotate(-0 604.9 233.860125)">.8498（上限）</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #183b63" x="776.9" y="179.928047" transform="rotate(-0 776.9 179.928047)">4 对照与审计</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="776.9" y="195.446484" transform="rotate(-0 776.9 195.446484)">question-only .8140</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="776.9" y="214.646484" transform="rotate(-0 776.9 214.646484)">LTT α=.1 coverage 0</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #1b1b1b" x="776.9" y="234.03675" transform="rotate(-0 776.9 234.03675)">首 token top1 .7123</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8.3px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #555555" x="437.2" y="317.096631" transform="rotate(-0 437.2 317.096631)">黑色箭头：主流程；各阶段均为同一 OOF 上的探索性结果（无独立测试集）。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p169b7a44a9">
+   <rect x="7.2" y="7.2" width="860" height="320"/>
+  </clipPath>
+ </defs>
+</svg>
