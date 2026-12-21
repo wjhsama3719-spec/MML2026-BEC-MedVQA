@@ -1,0 +1,111 @@
+{
+ "model": "Logistic C=1.0 on design_base + kg one-hot + kg x all behaviour features",
+ "n_features": 42,
+ "features": [
+  "fmt_starts_yn",
+  "fmt_log_nwords",
+  "fmt_hedge",
+  "sc_mode_share",
+  "cross_agree",
+  "quality",
+  "kgp=blind_spot",
+  "kgp=conflict",
+  "kgp=consistent",
+  "kgp=knowledge_free",
+  "kgp=missing",
+  "kgp=no_answer_entity",
+  "kgp=blind_spot_x_sc",
+  "kgp=conflict_x_sc",
+  "kgp=consistent_x_sc",
+  "kgp=knowledge_free_x_sc",
+  "kgp=missing_x_sc",
+  "kgp=no_answer_entity_x_sc",
+  "kgp=blind_spot_x_fmt_starts",
+  "kgp=conflict_x_fmt_starts",
+  "kgp=consistent_x_fmt_starts",
+  "kgp=knowledge_free_x_fmt_starts",
+  "kgp=missing_x_fmt_starts",
+  "kgp=no_answer_entity_x_fmt_starts",
+  "kgp=blind_spot_x_fmt_log",
+  "kgp=conflict_x_fmt_log",
+  "kgp=consistent_x_fmt_log",
+  "kgp=knowledge_free_x_fmt_log",
+  "kgp=missing_x_fmt_log",
+  "kgp=no_answer_entity_x_fmt_log",
+  "kgp=blind_spot_x_fmt_hedge",
+  "kgp=conflict_x_fmt_hedge",
+  "kgp=consistent_x_fmt_hedge",
+  "kgp=knowledge_free_x_fmt_hedge",
+  "kgp=missing_x_fmt_hedge",
+  "kgp=no_answer_entity_x_fmt_hedge",
+  "kgp=blind_spot_x_quality",
+  "kgp=conflict_x_quality",
+  "kgp=consistent_x_quality",
+  "kgp=knowledge_free_x_quality",
+  "kgp=missing_x_quality",
+  "kgp=no_answer_entity_x_quality"
+ ],
+ "overall": {
+  "n": 2122,
+  "auc": 0.7291083947190491,
+  "aurc": 0.3559726224725269,
+  "err_at_10": 0.25471698113207547
+ },
+ "by_arm": {
+  "base": {
+   "n": 1061,
+   "auc": 0.7220645495919992,
+   "aurc": 0.4159276514194225,
+   "err_at_10": 0.24528301886792453
+  },
+  "mmedpo": {
+   "n": 1061,
+   "auc": 0.7279065270636093,
+   "aurc": 0.3071477572841785,
+   "err_at_10": 0.24528301886792453
+  }
+ },
+ "by_qtype": {
+  "CLOSED": {
+   "n": 832,
+   "auc": 0.6657563025210084,
+   "aurc": 0.29061943700200293,
+   "err_at_10": 0.2891566265060241
+  },
+  "OPEN": {
+   "n": 1290,
+   "auc": 0.717187028657617,
+   "aurc": 0.4373892897753567,
+   "err_at_10": 0.2868217054263566
+  }
+ },
+ "delong_vs_joint": {
+  "auc1": 0.7291083947190491,
+  "auc2": 0.6991067933525497,
+  "delta": 0.03000160136649943,
+  "z": 3.8742881310295,
+  "p": 0.00010693683106334223,
+  "se": 0.007743771333426153
+ },
+ "delong_vs_stratified": {
+  "auc1": 0.7291083947190491,
+  "auc2": 0.7043913028006121,
+  "delta": 0.024717091918436962,
+  "z": 3.3968530678595856,
+  "p": 0.0006816555768596713,
+  "se": 0.007276467784934724
+ },
+ "delong_vs_bec_sc_only": {
+  "auc1": 0.7291083947190491,
+  "auc2": 0.710159780790719,
+  "delta": 0.018948613928330138,
+  "z": 3.1738347584644795,
+  "p": 0.0015043931012811958,
+  "se": 0.005970258494962602
+ },
+ "bootstrap": {
+  "point": 0.7291083947190491,
+  "ci_lo": 0.7024717128116179,
+  "ci_hi": 0.7548483187029287
+ }
+}

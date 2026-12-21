@@ -1,0 +1,61 @@
+{
+ "dataset": "vqarad_official",
+ "n_records": 902,
+ "n_questions": 451,
+ "acc_overall": 0.41796,
+ "arms": {
+  "base": {
+   "n": 451,
+   "acc": 0.40355,
+   "acc_CLOSED": 0.54212,
+   "acc_OPEN": 0.19101
+  },
+  "mmedpo": {
+   "n": 451,
+   "acc": 0.43237,
+   "acc_CLOSED": 0.5641,
+   "acc_OPEN": 0.23034
+  }
+ },
+ "signals": {
+  "accuracy": 0.41796,
+  "likelihood": {
+   "auc": 0.36404,
+   "aurc": 0.67843,
+   "err_at_10": 0.74444
+  },
+  "quality": {
+   "auc": 0.48451
+  },
+  "format": {
+   "auc": 0.67042,
+   "aurc": 0.48697,
+   "err_at_10": 0.48889
+  },
+  "type_prior": {
+   "auc": 0.63412,
+   "aurc": 0.51179,
+   "err_at_10": 0.55556
+  },
+  "cross_agree": {
+   "auc": 0.49783,
+   "agreement_rate": 0.96009
+  },
+  "format_sc_quality_type_prior": {
+   "auc": 0.67255,
+   "aurc": 0.4854,
+   "err_at_10": 0.43333
+  },
+  "type_prior_plus_likelihood": {
+   "auc": 0.67881
+  },
+  "type_prior_plus_quality": {
+   "auc": 0.62397
+  },
+  "type_prior_plus_format_quality_likelihood": {
+   "auc": 0.69304,
+   "aurc": 0.46313,
+   "err_at_10": 0.44444
+  }
+ }
+}

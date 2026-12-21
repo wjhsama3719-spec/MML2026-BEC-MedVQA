@@ -1,0 +1,174 @@
+{
+ "model": "RandomForestClassifier(n_estimators=500,min_samples_leaf=5,random_state=0) on G=current BEC features + content_type one-hot + logprob_mean",
+ "features": [
+  "fmt_starts_yn",
+  "fmt_log_nwords",
+  "fmt_hedge",
+  "sc_mode_share",
+  "cross_agree",
+  "quality",
+  "kgp=blind_spot",
+  "kgp=conflict",
+  "kgp=consistent",
+  "kgp=knowledge_free",
+  "kgp=missing",
+  "kgp=no_answer_entity",
+  "kgp=blind_spot_x_sc",
+  "kgp=conflict_x_sc",
+  "kgp=consistent_x_sc",
+  "kgp=knowledge_free_x_sc",
+  "kgp=missing_x_sc",
+  "kgp=no_answer_entity_x_sc",
+  "content_type=Abnormality",
+  "content_type=Color",
+  "content_type=KG",
+  "content_type=Modality",
+  "content_type=Organ",
+  "content_type=Plane",
+  "content_type=Position",
+  "content_type=Quantity",
+  "content_type=Shape",
+  "content_type=Size",
+  "logprob_mean"
+ ],
+ "n_features": 29,
+ "overall": {
+  "n": 2122,
+  "auc": 0.8278646667378385,
+  "aurc": 0.2772783037419441,
+  "err_at_10": 0.09433962264150944
+ },
+ "by_arm": {
+  "base": {
+   "n": 1061,
+   "auc": 0.8302614565298384,
+   "aurc": 0.3328192272684476,
+   "err_at_10": 0.1320754716981132
+  },
+  "mmedpo": {
+   "n": 1061,
+   "auc": 0.8161121216895597,
+   "aurc": 0.23326023971826046,
+   "err_at_10": 0.08490566037735849
+  },
+  "qtype_CLOSED": {
+   "n": 832,
+   "auc": 0.7398124467178175,
+   "aurc": 0.22700472042139513,
+   "err_at_10": 0.14457831325301204
+  },
+  "qtype_OPEN": {
+   "n": 1290,
+   "auc": 0.848838612368024,
+   "aurc": 0.33486602315429276,
+   "err_at_10": 0.10077519379844961
+  }
+ },
+ "compare_with_previous_oof": {
+  "score_likelihood": {
+   "n": 2122,
+   "auc": 0.47605423294544674,
+   "aurc": 0.5164331700469471,
+   "err_at_10": 0.419811320754717,
+   "delong_vs_optimized": {
+    "auc1": 0.8278646667378384,
+    "auc2": 0.47605423294544663,
+    "delta": 0.3518104337923918,
+    "z": 20.9601695203009,
+    "p": 1.515464769210933e-97,
+    "se": 0.016784713189063046
+   }
+  },
+  "score_type_prior": {
+   "n": 2122,
+   "auc": 0.583316430020284,
+   "aurc": 0.4708715604501519,
+   "err_at_10": 0.46226415094339623,
+   "delong_vs_optimized": {
+    "auc1": 0.8278646667378384,
+    "auc2": 0.5833164300202838,
+    "delta": 0.24454823671755466,
+    "z": 20.028822455351342,
+    "p": 3.0887535527211645e-89,
+    "se": 0.012209815992063765
+   }
+  },
+  "score_format": {
+   "n": 2122,
+   "auc": 0.6691345503718729,
+   "aurc": 0.3910099131508604,
+   "err_at_10": 0.2830188679245283,
+   "delong_vs_optimized": {
+    "auc1": 0.8278646667378384,
+    "auc2": 0.6691345503718729,
+    "delta": 0.15873011636596557,
+    "z": 15.912157147065031,
+    "p": 5.218404758926715e-57,
+    "se": 0.00997539899203692
+   }
+  },
+  "score_stratified_interaction": {
+   "n": 2122,
+   "auc": 0.7101597807907192,
+   "aurc": 0.36314353221953816,
+   "err_at_10": 0.19339622641509435,
+   "delong_vs_optimized": {
+    "auc1": 0.8278646667378384,
+    "auc2": 0.710159780790719,
+    "delta": 0.11770488594711948,
+    "z": 13.435518189592482,
+    "p": 3.7443801128464026e-41,
+    "se": 0.00876072543583
+   }
+  },
+  "score_joint": {
+   "n": 2122,
+   "auc": 0.6991067933525498,
+   "aurc": 0.3724246115054085,
+   "err_at_10": 0.27358490566037735,
+   "delong_vs_optimized": {
+    "auc1": 0.8278646667378384,
+    "auc2": 0.6991067933525497,
+    "delta": 0.12875787338528877,
+    "z": 13.296683980138498,
+    "p": 2.4196358039662826e-40,
+    "se": 0.009683457437780485
+   }
+  },
+  "score_stratified": {
+   "n": 2122,
+   "auc": 0.7043913028006121,
+   "aurc": 0.3736861880267392,
+   "err_at_10": 0.2830188679245283,
+   "delong_vs_optimized": {
+    "auc1": 0.8278646667378384,
+    "auc2": 0.7043913028006121,
+    "delta": 0.1234733639372263,
+    "z": 13.330851501488556,
+    "p": 1.5313970624714981e-40,
+    "se": 0.00926222634191364
+   }
+  }
+ },
+ "delong_opt_vs_bec_base": {
+  "auc1": 0.8302614565298383,
+  "auc2": 0.7152304455499789,
+  "delta": 0.11503101097985935,
+  "z": 9.244507035586066,
+  "p": 2.3632754970414618e-20,
+  "se": 0.012443174150558352
+ },
+ "delong_opt_vs_bec_mmedpo": {
+  "auc1": 0.8161121216895597,
+  "auc2": 0.6941898105046049,
+  "delta": 0.12192231118495478,
+  "z": 9.440116747252972,
+  "p": 3.7236428061697434e-21,
+  "se": 0.012915339338407395
+ },
+ "bootstrap_optimized": {
+  "point": 0.8278646667378385,
+  "ci_lo": 0.8061649630362293,
+  "ci_hi": 0.8484408857999061
+ }
+}

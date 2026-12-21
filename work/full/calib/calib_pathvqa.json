@@ -1,0 +1,51 @@
+{
+ "dataset": "pathvqa",
+ "n_records": 300,
+ "n_questions": 300,
+ "acc_overall": 0.28667,
+ "arms": {
+  "base": {
+   "n": 300,
+   "acc": 0.28667,
+   "acc_CLOSED": 0.50314,
+   "acc_OPEN": 0.04255
+  }
+ },
+ "signals": {
+  "accuracy": 0.28667,
+  "likelihood": {
+   "auc": 0.26549,
+   "aurc": 0.85747,
+   "err_at_10": 0.96667
+  },
+  "quality": {
+   "auc": 0.50435
+  },
+  "format": {
+   "auc": 0.76108,
+   "aurc": 0.57213,
+   "err_at_10": 0.63333
+  },
+  "type_prior": {
+   "auc": 0.7359,
+   "aurc": 0.59785,
+   "err_at_10": 0.6
+  },
+  "format_sc_quality_type_prior": {
+   "auc": 0.75967,
+   "aurc": 0.58291,
+   "err_at_10": 0.46667
+  },
+  "type_prior_plus_likelihood": {
+   "auc": 0.79021
+  },
+  "type_prior_plus_quality": {
+   "auc": 0.73204
+  },
+  "type_prior_plus_format_quality_likelihood": {
+   "auc": 0.7757,
+   "aurc": 0.57053,
+   "err_at_10": 0.53333
+  }
+ }
+}
